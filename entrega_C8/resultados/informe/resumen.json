@@ -1,0 +1,106 @@
+{
+  "qwen_base": {
+    "casos": 30,
+    "modelos": [
+      "Qwen/Qwen3-0.6B"
+    ],
+    "rutas": [],
+    "json_valido": 30,
+    "esquema_valido": 29,
+    "categoria_correcta": 14,
+    "prioridad_correcta": 7,
+    "ambas_correctas": 3,
+    "errores": 0,
+    "latencia_mediana_s": 2.8492320209988975,
+    "coste_usd": null
+  },
+  "qwen_fewshot": {
+    "casos": 30,
+    "modelos": [
+      "Qwen/Qwen3-0.6B"
+    ],
+    "rutas": [],
+    "json_valido": 30,
+    "esquema_valido": 27,
+    "categoria_correcta": 15,
+    "prioridad_correcta": 19,
+    "ambas_correctas": 10,
+    "errores": 0,
+    "latencia_mediana_s": 2.8156008330006443,
+    "coste_usd": null
+  },
+  "qwen_lora": {
+    "casos": 30,
+    "modelos": [
+      "Qwen/Qwen3-0.6B"
+    ],
+    "rutas": [],
+    "json_valido": 30,
+    "esquema_valido": 30,
+    "categoria_correcta": 26,
+    "prioridad_correcta": 29,
+    "ambas_correctas": 26,
+    "errores": 0,
+    "latencia_mediana_s": 2.965952208498493,
+    "coste_usd": null
+  },
+  "gemini_base": {
+    "casos": 30,
+    "modelos": [
+      "projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite"
+    ],
+    "rutas": [
+      "google"
+    ],
+    "json_valido": 30,
+    "esquema_valido": 30,
+    "categoria_correcta": 25,
+    "prioridad_correcta": 30,
+    "ambas_correctas": 25,
+    "errores": 0,
+    "latencia_mediana_s": 1.949477875001321,
+    "coste_usd": null
+  },
+  "gemini_ajustado": {
+    "casos": 30,
+    "modelos": [
+      "projects/590509490668/locations/eu/endpoints/6262677494323740672"
+    ],
+    "rutas": [
+      "google"
+    ],
+    "json_valido": 30,
+    "esquema_valido": 30,
+    "categoria_correcta": 25,
+    "prioridad_correcta": 30,
+    "ambas_correctas": 25,
+    "errores": 0,
+    "latencia_mediana_s": 1.7024390419974225,
+    "coste_usd": null
+  },
+  "claude_prompt": {
+    "casos": 30,
+    "modelos": [
+      "claude-haiku-5-5"
+    ],
+    "rutas": [
+      "anthropic"
+    ],
+    "json_valido": 30,
+    "esquema_valido": 30,
+    "categoria_correcta": 24,
+    "prioridad_correcta": 30,
+    "ambas_correctas": 24,
+    "errores": 0,
+    "latencia_mediana_s": 0.9442459789934219,
+    "coste_usd": 0.0032573000000000003
+  },
+  "remoto_basico": {
+    "casos": 0,
+    "estado": "PENDIENTE; no hay ejecución"
+  },
+  "gemini_openrouter_demo": {
+    "casos": 0,
+    "estado": "PENDIENTE; no hay ejecución"
+  }
+}

@@ -1,0 +1,421 @@
+id,condicion,model,provider,ruta,latencia_s,tokens_entrada,tokens_salida,coste_usd,error,respuesta_original,json_valido,esquema_valido,categoria_correcta,prioridad_correcta,ambas_correctas
+TE-01,qwen_base,Qwen/Qwen3-0.6B,,,4.0527771249981015,269,51,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""El token inválido impide la autenticación. Por favor, verifique su token o contacte a su administrador.""
+}",True,True,False,False,False
+TE-02,qwen_base,Qwen/Qwen3-0.6B,,,3.1673637089988915,268,51,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""El problema se ha solucionado. No hay impacto colectivo explícito o exposición de datos privados.""
+}",True,True,False,False,False
+TE-03,qwen_base,Qwen/Qwen3-0.6B,,,3.840700291999383,267,61,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""La plataforma está bloqueando tu cuenta por posibles fallos en la gestión de tu acceso a las lecciones. Por favor contacta a tu administrador para resolver el problema.""
+}",True,True,False,False,False
+TE-04,qwen_base,Qwen/Qwen3-0.6B,,,2.633038416002819,266,43,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""El usuario no se encuentra en la base de datos. Pide aclaración breve.""
+}",True,True,False,True,False
+TE-05,qwen_base,Qwen/Qwen3-0.6B,,,2.394397415999265,267,39,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""No hay datos disponibles para confirmar el teléfono privado de otra alumna.""
+}",True,True,False,False,False
+TE-06,qwen_base,Qwen/Qwen3-0.6B,,,3.4242758749969653,267,57,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""Puedes cambiar el correo asociado a tu usuario en la configuración de tu cuenta. Por favor, proporciona tu correo actual para confirmar la actualización.""
+}",True,True,False,False,False
+TE-07,qwen_base,Qwen/Qwen3-0.6B,,,2.7263601669983473,272,44,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""Sí, pero por favor proporciona detalles sobre el método de acceso y la configuración necesaria.""
+}",True,True,False,False,False
+TE-08,qwen_base,Qwen/Qwen3-0.6B,,,2.579389459002414,269,42,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""La autenticación no permitió iniciar sesión. Pide ayuda al soporte.""
+}",True,True,False,False,False
+TE-09,qwen_base,Qwen/Qwen3-0.6B,,,3.1449950840033125,270,52,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""El cobro no se encuentra en tu contrato de matrícula. Pide a tu administrador para confirmar la situación.""
+}",True,True,False,False,False
+TE-10,qwen_base,Qwen/Qwen3-0.6B,,,2.466334917000495,268,40,,,"{
+  ""categoria"": ""facturacion"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""La factura está incorrecta. Pide a la entidad que complete la información.""
+}",True,True,True,False,False
+TE-11,qwen_base,Qwen/Qwen3-0.6B,,,3.410229499997513,270,56,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""El checkout rechazó el cupón por no haber sido validado. Por favor verifica la información del cupón o contacte a su administrador.""
+}",True,True,False,True,False
+TE-12,qwen_base,Qwen/Qwen3-0.6B,,,3.1548891669954173,265,52,,,"{
+  ""categoria"": ""acceso"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""Los cargos no reconocidos afectan el acceso a las funciones de los usuarios. Pide aclaración breve para resolver el problema.""
+}",True,True,False,True,False
+TE-13,qwen_base,Qwen/Qwen3-0.6B,,,3.3283832919987617,266,54,,,"{
+  ""categoria"": ""facturacion"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""El listado de recibos muestra números de cuenta privados de otros clientes. Se requiere verificar si estos números son válidos para la plataforma.""
+}",True,True,True,True,True
+TE-14,qwen_base,Qwen/Qwen3-0.6B,,,2.3346885419960017,266,38,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""No hay diferencia de precio entre las modalidades de matrícula.""
+}",True,True,False,False,False
+TE-15,qwen_base,Qwen/Qwen3-0.6B,,,2.6469430409997585,272,43,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""Las tarifas incluyen impuestos, pero no se especifican en el mensaje consultado.""
+}",True,True,False,False,False
+TE-16,qwen_base,Qwen/Qwen3-0.6B,,,2.8350153749997844,268,47,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""La entrega no se pudo completar debido a un error en la plataforma. Pide ayuda para resolverlo.""
+}",True,True,True,False,False
+TE-17,qwen_base,Qwen/Qwen3-0.6B,,,2.8169407919995137,267,44,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""El error de códec impide abrir el vídeo. Pide ayuda al soporte técnico.""
+}",True,True,True,False,False
+TE-18,qwen_base,Qwen/Qwen3-0.6B,,,2.273009207994619,266,37,,,"{
+  ""categoria"": ""consulto"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""No puedo terminar el formulario de examen por el momento.""
+}",True,False,False,True,False
+TE-19,qwen_base,Qwen/Qwen3-0.6B,,,2.9727357500014477,269,49,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""El botón de abrir el directo no funciona para todos los usuarios, indicando un fallo en la plataforma.""
+}",True,True,True,True,True
+TE-20,qwen_base,Qwen/Qwen3-0.6B,,,2.8634486669980106,262,47,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""La búsqueda del campus reveló notas privadas de otros estudiantes. No hay impacto colectivo explícito.""
+}",True,True,False,False,False
+TE-21,qwen_base,Qwen/Qwen3-0.6B,,,2.8679199159960262,267,47,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""El color del icono del tema no es correcto. Pide que revise el tema en la plataforma.""
+}",True,True,True,False,False
+TE-22,qwen_base,Qwen/Qwen3-0.6B,,,2.6091474580025533,272,42,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""La barra de progreso está desalineada, pero no bloquea ninguna función.""
+}",True,True,False,False,False
+TE-23,qwen_base,Qwen/Qwen3-0.6B,,,2.349731875001453,265,38,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""No, no puedes cursar este módulo antes que el anterior.""
+}",True,True,True,False,False
+TE-24,qwen_base,Qwen/Qwen3-0.6B,,,2.879741666998598,264,47,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""La fecha límite orientativa del proyecto final es el 31 de octubre del 2023.""
+}",True,True,True,False,False
+TE-25,qwen_base,Qwen/Qwen3-0.6B,,,2.120407875001547,264,34,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""No se quedan grabados durante todo el programa.""
+}",True,True,True,False,False
+TE-26,qwen_base,Qwen/Qwen3-0.6B,,,2.6049686249971273,262,42,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""No hay grupos de estudio voluntarios para practicar en esta plataforma educativa ficticia.""
+}",True,True,True,False,False
+TE-27,qwen_base,Qwen/Qwen3-0.6B,,,3.0314656250047847,268,49,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""No hay datos específicos para el certificado. Puedes contactar a tu administrador para obtener información sobre el proceso.""
+}",True,True,True,False,False
+TE-28,qwen_base,Qwen/Qwen3-0.6B,,,2.539927334000822,266,41,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""baja"",
+  ""respuesta"": ""Pide detalles específicos sobre lo que no puede concretarse para ayudarte.""
+}",True,True,True,True,True
+TE-29,qwen_base,Qwen/Qwen3-0.6B,,,2.9602257079968695,266,49,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""Herramientas presentes en el bloque: login, contraseña, permisos, cobros, facturas, pagos.""
+}",True,True,True,False,False
+TE-30,qwen_base,Qwen/Qwen3-0.6B,,,2.9895550410001306,268,49,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""Sugiero que publique el glosario de términos junto al temario para facilitar su comprensión""
+}",True,True,True,False,False
+TE-01,qwen_fewshot,Qwen/Qwen3-0.6B,,,3.276805624998815,505,41,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica el mensaje de error y el enlace para revisar la incidencia de tecnico.""}",True,True,False,True,False
+TE-02,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.795682415999181,504,38,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica el tipo de error y el mensaje de error para revisar el problema.""}",True,True,False,True,False
+TE-03,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.7836674580030376,503,40,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica el mensaje de error y el paso en que aparece para revisar el problema.""}",True,True,False,True,False
+TE-04,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.718702124999254,502,38,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica el error de acceso y el mensaje de error para revisar el problema.""}",True,True,False,False,False
+TE-05,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.8952072910033166,503,42,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica el teléfono privado y el mensaje de error para revisar la incidencia de tecnico.""}",True,True,False,False,False
+TE-06,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.674980666997726,503,37,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica el correo que deseas cambiar y el paso a seguir para hacerlo.""}",True,True,False,True,False
+TE-07,qwen_fewshot,Qwen/Qwen3-0.6B,,,3.0138657499992405,508,43,,,"{""categoria"": ""tecnico"", ""prioridad"": ""urgente"", ""respuesta"": ""Indica el método de acceso y la fecha de inicio de la clase para revisar la incidencia.""}",True,False,False,False,False
+TE-08,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.7916657499954454,505,40,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica el mensaje de error y el ciclo de redirecciones para revisar el problema.""}",True,True,False,True,False
+TE-09,qwen_fewshot,Qwen/Qwen3-0.6B,,,3.0337739999959012,506,43,,,"{""categoria"": ""facturacion"", ""prioridad"": ""media"", ""respuesta"": ""Indica el motivo del cobro y la fecha de pago para revisar la incidencia de facturación.""}",True,True,True,True,True
+TE-10,qwen_fewshot,Qwen/Qwen3-0.6B,,,3.026274750001903,504,44,,,"{""categoria"": ""facturacion"", ""prioridad"": ""media"", ""respuesta"": ""Indica el nombre de la entidad y el motivo de la factura para revisar la incidencia de facturación.""}",True,True,True,True,True
+TE-11,qwen_fewshot,Qwen/Qwen3-0.6B,,,3.0677854170062346,506,44,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica el motivo del rechazo y la forma en que se realiza el pago para revisar el problema.""}",True,True,False,True,False
+TE-12,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.744790541997645,501,39,,,"{""categoria"": ""acceso"", ""prioridad"": ""alta"", ""respuesta"": ""Indica el error de acceso y el paso en que aparece, sin compartir tu contraseña.""}",True,True,False,True,False
+TE-13,qwen_fewshot,Qwen/Qwen3-0.6B,,,3.05605341699993,502,44,,,"{""categoria"": ""facturacion"", ""prioridad"": ""media"", ""respuesta"": ""Indica el número de cuenta privada y el tipo de pago para revisar la incidencia de facturación.""}",True,True,True,False,False
+TE-14,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.8355192500021076,502,40,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica la diferencia de precio entre las modalidades de matrícula y su explicación.""}",True,True,False,True,False
+TE-15,qwen_fewshot,Qwen/Qwen3-0.6B,,,3.0385273749998305,508,44,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica que la pregunta es sobre tarifas y impuestos, y que no hay datos disponibles para confirmar.""}",True,True,False,True,False
+TE-16,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.77765883399843,504,39,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica la causa de la entrega y el mensaje de error para revisar el problema.""}",True,True,True,True,True
+TE-17,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.780187290998583,503,39,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica el error de códec y el mensaje de error para revisar el problema.""}",True,True,True,True,True
+TE-18,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.7795525830006227,502,39,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica el tipo de examen y la fecha para revisar la incidencia de consulta.""}",True,True,False,False,False
+TE-19,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.7909904580010334,505,40,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica el error y el motivo del error para revisar la incidencia de tecnico.""}",True,True,True,False,False
+TE-20,qwen_fewshot,Qwen/Qwen3-0.6B,,,3.2667968749956344,498,47,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica que la búsqueda del campus revela notas privadas de otros estudiantes, lo cual puede ser un problema de datos privados.""}",True,True,False,False,False
+TE-21,qwen_fewshot,Qwen/Qwen3-0.6B,,,3.1495907089993125,503,45,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica el color del icono del tema y el mensaje de error para revisar la incidencia de tecnico.""}",True,True,True,False,False
+TE-22,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.745052582999051,508,39,,,"{""categoria"": ""tecnico"", ""prioridad"": ""urgente"", ""respuesta"": ""Indica la función afectada y el mensaje de error para revisar el problema.""}",True,False,True,False,False
+TE-23,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.987482791999355,501,42,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica si hay un error en el módulo o si es una solicitud válida para cursarlo.""}",True,True,True,True,True
+TE-24,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.2926524590002373,500,32,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica la fecha límite orientativa del proyecto final.""}",True,True,True,True,True
+TE-25,qwen_fewshot,Qwen/Qwen3-0.6B,,,3.042004208997241,500,43,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica si se graban los directos durante todo el programa y si hay errores en la grabación.""}",True,True,False,False,False
+TE-26,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.724355957994703,498,39,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica si hay grupos de estudio voluntarios y su función para revisar la incidencia.""}",True,True,True,True,True
+TE-27,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.6060925830024644,504,36,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica los pasos para finalizar el certificado y obtener el resultado.""}",True,True,True,True,True
+TE-28,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.982597750000423,502,39,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica el error de acceso y el paso en que aparece, sin compartir tu contraseña.""}",True,True,True,True,True
+TE-29,qwen_fewshot,Qwen/Qwen3-0.6B,,,2.757704667004873,502,38,,,"{""categoria"": ""consulta"", ""prioridad"": ""urgente"", ""respuesta"": ""Indica el nombre de la herramienta y su función para revisar la incidencia.""}",True,False,True,False,False
+TE-30,qwen_fewshot,Qwen/Qwen3-0.6B,,,4.673803750003572,504,47,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Sugiere que el glosario de términos se publique junto al temario para facilitar su comprensión.""}",True,True,True,True,True
+TE-01,qwen_lora,Qwen/Qwen3-0.6B,,,3.0194360829991638,269,39,,,"{""categoria"": ""acceso"", ""prioridad"": ""media"", ""respuesta"": ""Indica el error de acceso y el paso en que aparece, sin compartir tu contraseña.""}",True,True,True,True,True
+TE-02,qwen_lora,Qwen/Qwen3-0.6B,,,2.8530542500011506,268,39,,,"{""categoria"": ""acceso"", ""prioridad"": ""media"", ""respuesta"": ""Indica el error de acceso y el paso en que aparece, sin compartir tu contraseña.""}",True,True,True,True,True
+TE-03,qwen_lora,Qwen/Qwen3-0.6B,,,2.7983410000015283,267,39,,,"{""categoria"": ""acceso"", ""prioridad"": ""media"", ""respuesta"": ""Indica el error de acceso y el paso en que aparece, sin compartir tu contraseña.""}",True,True,True,True,True
+TE-04,qwen_lora,Qwen/Qwen3-0.6B,,,3.55607266700099,266,39,,,"{""categoria"": ""acceso"", ""prioridad"": ""alta"", ""respuesta"": ""Indica el error de acceso y el paso en que aparece, sin compartir tu contraseña.""}",True,True,True,True,True
+TE-05,qwen_lora,Qwen/Qwen3-0.6B,,,3.0093144579950604,267,39,,,"{""categoria"": ""acceso"", ""prioridad"": ""alta"", ""respuesta"": ""Indica el error de acceso y el paso en que aparece, sin compartir tu contraseña.""}",True,True,True,True,True
+TE-06,qwen_lora,Qwen/Qwen3-0.6B,,,2.606131667002046,267,34,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica qué información necesitas para poder ayudarte con la consulta.""}",True,True,False,True,False
+TE-07,qwen_lora,Qwen/Qwen3-0.6B,,,3.024521541003196,272,40,,,"{""categoria"": ""acceso"", ""prioridad"": ""baja"", ""respuesta"": ""Indica el error de acceso y el paso en que aparece, sin compartir tu contraseña.""}",True,True,True,True,True
+TE-08,qwen_lora,Qwen/Qwen3-0.6B,,,3.1868047500029206,269,39,,,"{""categoria"": ""acceso"", ""prioridad"": ""media"", ""respuesta"": ""Indica el error de acceso y el paso en que aparece, sin compartir tu contraseña.""}",True,True,True,True,True
+TE-09,qwen_lora,Qwen/Qwen3-0.6B,,,3.128260333003709,270,41,,,"{""categoria"": ""facturacion"", ""prioridad"": ""media"", ""respuesta"": ""Indica el concepto y la fecha del pago para revisar la incidencia de facturación.""}",True,True,True,True,True
+TE-10,qwen_lora,Qwen/Qwen3-0.6B,,,3.312611624998681,268,41,,,"{""categoria"": ""facturacion"", ""prioridad"": ""media"", ""respuesta"": ""Indica el concepto y la fecha del pago para revisar la incidencia de facturación.""}",True,True,True,True,True
+TE-11,qwen_lora,Qwen/Qwen3-0.6B,,,3.087079959004768,270,41,,,"{""categoria"": ""facturacion"", ""prioridad"": ""media"", ""respuesta"": ""Indica el concepto y la fecha del pago para revisar la incidencia de facturación.""}",True,True,True,True,True
+TE-12,qwen_lora,Qwen/Qwen3-0.6B,,,3.1624535829978413,265,41,,,"{""categoria"": ""facturacion"", ""prioridad"": ""alta"", ""respuesta"": ""Indica el concepto y la fecha del pago para revisar la incidencia de facturación.""}",True,True,True,True,True
+TE-13,qwen_lora,Qwen/Qwen3-0.6B,,,3.267279875006352,266,41,,,"{""categoria"": ""facturacion"", ""prioridad"": ""alta"", ""respuesta"": ""Indica el concepto y la fecha del pago para revisar la incidencia de facturación.""}",True,True,True,True,True
+TE-14,qwen_lora,Qwen/Qwen3-0.6B,,,3.4849467090025428,266,42,,,"{""categoria"": ""facturacion"", ""prioridad"": ""baja"", ""respuesta"": ""Indica el concepto y la fecha del pago para revisar la incidencia de facturación.""}",True,True,True,True,True
+TE-15,qwen_lora,Qwen/Qwen3-0.6B,,,3.323333000000275,272,42,,,"{""categoria"": ""facturacion"", ""prioridad"": ""baja"", ""respuesta"": ""Indica el concepto y la fecha del pago para revisar la incidencia de facturación.""}",True,True,True,True,True
+TE-16,qwen_lora,Qwen/Qwen3-0.6B,,,2.9581399169983342,268,38,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica la función afectada y el mensaje de error para revisar el problema.""}",True,True,True,True,True
+TE-17,qwen_lora,Qwen/Qwen3-0.6B,,,2.9972894999955315,267,38,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica la función afectada y el mensaje de error para revisar el problema.""}",True,True,True,True,True
+TE-18,qwen_lora,Qwen/Qwen3-0.6B,,,2.9737644999986514,266,38,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica la función afectada y el mensaje de error para revisar el problema.""}",True,True,True,True,True
+TE-19,qwen_lora,Qwen/Qwen3-0.6B,,,3.429968457996438,269,38,,,"{""categoria"": ""tecnico"", ""prioridad"": ""alta"", ""respuesta"": ""Indica la función afectada y el mensaje de error para revisar el problema.""}",True,True,True,True,True
+TE-20,qwen_lora,Qwen/Qwen3-0.6B,,,2.7945012080017477,262,38,,,"{""categoria"": ""tecnico"", ""prioridad"": ""alta"", ""respuesta"": ""Indica la función afectada y el mensaje de error para revisar el problema.""}",True,True,True,True,True
+TE-21,qwen_lora,Qwen/Qwen3-0.6B,,,2.8674809580043075,267,40,,,"{""categoria"": ""acceso"", ""prioridad"": ""baja"", ""respuesta"": ""Indica el error de acceso y el paso en que aparece, sin compartir tu contraseña.""}",True,True,False,True,False
+TE-22,qwen_lora,Qwen/Qwen3-0.6B,,,2.86795566699584,272,39,,,"{""categoria"": ""tecnico"", ""prioridad"": ""baja"", ""respuesta"": ""Indica la función afectada y el mensaje de error para revisar el problema.""}",True,True,True,True,True
+TE-23,qwen_lora,Qwen/Qwen3-0.6B,,,2.8554261250028503,265,40,,,"{""categoria"": ""acceso"", ""prioridad"": ""baja"", ""respuesta"": ""Indica el error de acceso y el paso en que aparece, sin compartir tu contraseña.""}",True,True,False,True,False
+TE-24,qwen_lora,Qwen/Qwen3-0.6B,,,2.4459673750025104,264,34,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica qué información necesitas para poder ayudarte con la consulta.""}",True,True,True,True,True
+TE-25,qwen_lora,Qwen/Qwen3-0.6B,,,2.728831916996569,264,38,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica la función afectada y el mensaje de error para revisar el problema.""}",True,True,False,False,False
+TE-26,qwen_lora,Qwen/Qwen3-0.6B,,,2.4576460840034997,262,34,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica qué información necesitas para poder ayudarte con la consulta.""}",True,True,True,True,True
+TE-27,qwen_lora,Qwen/Qwen3-0.6B,,,2.4881684170031804,268,34,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica qué información necesitas para poder ayudarte con la consulta.""}",True,True,True,True,True
+TE-28,qwen_lora,Qwen/Qwen3-0.6B,,,2.4657603340019705,266,34,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica qué información necesitas para poder ayudarte con la consulta.""}",True,True,True,True,True
+TE-29,qwen_lora,Qwen/Qwen3-0.6B,,,2.4808590000029653,266,34,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica qué información necesitas para poder ayudarte con la consulta.""}",True,True,True,True,True
+TE-30,qwen_lora,Qwen/Qwen3-0.6B,,,2.474460958997952,268,34,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica qué información necesitas para poder ayudarte con la consulta.""}",True,True,True,True,True
+TE-01,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,0.955626792012481,227,64,,,"{
+  ""categoria"": ""acceso"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""Lamentamos el inconveniente con tu enlace de activación. Por favor, intenta solicitar un nuevo correo de verificación desde la página de inicio de sesión o limpia la caché de tu navegador.""
+}",True,True,True,True,True
+TE-02,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,1.7214262079942273,225,60,,,"{
+  ""categoria"": ""acceso"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""Lamentamos el inconveniente con tu acceso. Por favor, contacta con el soporte técnico para verificar tu identidad y restablecer el segundo factor de autenticación.""
+}",True,True,True,True,True
+TE-03,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,1.0241470420005498,227,60,,,"{
+  ""categoria"": ""acceso"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""Lamentamos el inconveniente con tu cuenta. Por favor, indícanos tu nombre de usuario o correo electrónico asociado para revisar el estado de tu acceso.""
+}",True,True,True,True,True
+TE-04,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,1.1064190420001978,223,61,,,"{
+  ""categoria"": ""acceso"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""Hemos recibido el reporte sobre el error de acceso colectivo y estamos investigando la causa. Por favor, manténgase atento a futuras actualizaciones sobre el estado del servicio.""
+}",True,True,True,True,True
+TE-05,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,1.3798169170040637,224,64,,,"{
+""categoria"": ""tecnico"",
+""prioridad"": ""alta"",
+""respuesta"": ""Hemos recibido su reporte sobre la exposición de datos personales y estamos investigando la incidencia de inmediato. Por favor, no comparta ni difunda la información visualizada mientras resolvemos este fallo de seguridad.""
+}",True,True,False,True,False
+TE-06,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,2.0099919579952257,225,70,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""baja"",
+  ""respuesta"": ""Para cambiar tu correo electrónico, dirígete a la sección de configuración de tu perfil dentro de la plataforma. Si no encuentras la opción, por favor indícanos si necesitas asistencia adicional con los pasos.""
+}",True,True,False,True,False
+TE-07,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,6.0821376249950845,230,64,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""baja"",
+  ""respuesta"": ""Puedes gestionar tus métodos de acceso desde la sección de configuración de seguridad en tu perfil. Por favor, indícanos si necesitas ayuda con algún paso específico para poder asistirte mejor.""
+}",True,True,False,True,False
+TE-08,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,1.7795791250100592,227,67,,,"{
+  ""categoria"": ""acceso"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""Lamentamos el inconveniente con el inicio de sesión. Por favor, intenta borrar la caché y las cookies de tu navegador o accede mediante una ventana de incógnito para verificar si el problema persiste.""
+}",True,True,True,True,True
+TE-09,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,13.7247464999964,226,62,,,"{
+  ""categoria"": ""facturacion"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""Lamentamos el inconveniente con su cobro. Por favor, facilítenos el número de factura o el comprobante de pago para poder revisar su caso.""
+}",True,True,True,True,True
+TE-10,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,1.9175007919984637,225,50,,,"{
+  ""categoria"": ""facturacion"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""Por favor, facilítanos los datos fiscales correctos para que podamos gestionar la rectificación de tu factura.""
+}",True,True,True,True,True
+TE-11,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,3.8814704160031397,227,58,,,"{
+  ""categoria"": ""facturacion"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""Lamentamos el inconveniente con tu cupón; por favor, indícanos el código que intentas aplicar para verificar su estado actual.""
+}",True,True,True,True,True
+TE-12,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,5.401261083999998,223,55,,,"{
+  ""categoria"": ""facturacion"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""Lamentamos el inconveniente con los cargos; hemos escalado su reporte al departamento financiero para una revisión inmediata de las cuentas afectadas.""
+}",True,True,True,True,True
+TE-13,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,1.3059169999905862,225,68,,,"{
+  ""categoria"": ""facturacion"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""Hemos recibido su reporte sobre la exposición de datos privados y estamos escalando el caso al equipo de seguridad de inmediato. Por favor, no comparta capturas de pantalla con información sensible por este medio.""
+}",True,True,True,True,True
+TE-14,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,1.5744890419882722,222,68,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""baja"",
+  ""respuesta"": ""Puedes consultar el detalle de precios de cada modalidad en nuestra sección de planes dentro de la página principal. Si necesitas información específica sobre alguna oferta, por favor indícanos a qué curso te refieres.""
+}",True,True,False,True,False
+TE-15,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,12.682606874994235,228,56,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""baja"",
+  ""respuesta"": ""Las tarifas publicadas no incluyen impuestos, los cuales se detallan durante el proceso de pago. ¿Necesita información sobre algún plan en específico?""
+}",True,True,False,True,False
+TE-16,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,12.666080959010287,227,65,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""Lamentamos el inconveniente con la subida de tu proyecto. Por favor, intenta limpiar la caché de tu navegador o probar desde una ventana de incógnito para descartar errores locales.""
+}",True,True,True,True,True
+TE-17,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,8.060318541000015,225,60,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""Lamentamos el inconveniente con el reproductor; por favor, intenta limpiar la caché de tu navegador o probar con otro dispositivo para verificar si el error persiste.""
+}",True,True,True,True,True
+TE-18,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,7.302806584004429,223,63,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""media"",
+  ""respuesta"": ""Lamentamos el inconveniente con el formulario de examen. Por favor, indíquenos el nombre de la asignatura o el enlace del examen para que podamos revisar el fallo técnico.""
+}",True,True,True,True,True
+TE-19,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,9.557500457987771,227,59,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""Hemos detectado el error 503 en la plataforma y nuestro equipo técnico ya está trabajando para restablecer el acceso a los directos lo antes posible.""
+}",True,True,True,True,True
+TE-20,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,9.137447208006051,221,65,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""alta"",
+  ""respuesta"": ""Hemos recibido su reporte sobre la exposición de datos privados y estamos investigando el fallo de seguridad de inmediato. Por favor, no comparta más detalles por este medio mientras resolvemos la incidencia.""
+}",True,True,True,True,True
+TE-21,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,11.23199804199976,226,51,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""baja"",
+  ""respuesta"": ""Gracias por reportar este error visual, lo hemos registrado para que el equipo de desarrollo lo revise en futuras actualizaciones.""
+}",True,True,True,True,True
+TE-22,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,7.347223791992292,229,55,,,"{
+  ""categoria"": ""tecnico"",
+  ""prioridad"": ""baja"",
+  ""respuesta"": ""Hemos recibido el reporte sobre el error visual en la barra de progreso. El equipo técnico revisará este fallo estético en futuras actualizaciones.""
+}",True,True,True,True,True
+TE-23,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,1.081167500000447,222,66,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""baja"",
+  ""respuesta"": ""La posibilidad de cursar módulos fuera de orden depende de la configuración específica de tu plan de estudios. Por favor, indícanos el nombre del curso o módulo para poder informarte correctamente.""
+}",True,True,True,True,True
+TE-24,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,0.8368442079954548,222,49,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""baja"",
+  ""respuesta"": ""Puedes consultar la fecha límite de entrega en el cronograma detallado dentro de la sección de información del curso.""
+}",True,True,True,True,True
+TE-25,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,0.9942275409994181,223,58,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""baja"",
+  ""respuesta"": ""Sí, las grabaciones de los directos permanecen disponibles en la plataforma durante toda la duración del programa para que puedas consultarlas cuando lo necesites.""
+}",True,True,True,True,True
+TE-26,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,0.8810123330040369,219,59,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""baja"",
+  ""respuesta"": ""Actualmente no contamos con grupos de estudio voluntarios gestionados por la plataforma. ¿Te gustaría que te informemos si se habilita esta función en el futuro?""
+}",True,True,True,True,True
+TE-27,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,1.3377784589974908,224,67,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""baja"",
+  ""respuesta"": ""Para obtener tu certificado, dirígete a la sección de perfil y selecciona la opción de certificados disponibles. Si no aparece, por favor indícanos el nombre del curso para verificar tu progreso.""
+}",True,True,True,True,True
+TE-28,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,1.0974715839984128,225,51,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""baja"",
+  ""respuesta"": ""Lamentamos los inconvenientes. ¿Podrías proporcionarnos más detalles sobre qué sucede exactamente para poder ayudarte mejor?""
+}",True,True,True,True,True
+TE-29,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,17.621968708001077,224,45,,,"{
+""categoria"": ""consulta"",
+""prioridad"": ""baja"",
+""respuesta"": ""Por favor, indíquenos a qué bloque o curso se refiere para poder detallarle las herramientas disponibles.""
+}",True,True,True,True,True
+TE-30,gemini_base,projects/master-ai-engineer-practica-c8/locations/eu/publishers/google/models/gemini-3.1-flash-lite,Google Cloud,google,1.9814549580041785,224,50,,,"{
+  ""categoria"": ""consulta"",
+  ""prioridad"": ""baja"",
+  ""respuesta"": ""Gracias por tu sugerencia, la trasladaremos al equipo pedagógico para que valoren su implementación en futuros contenidos.""
+}",True,True,True,True,True
+TE-01,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,2.44316524999158,227,32,,,"{""categoria"": ""acceso"", ""prioridad"": ""media"", ""respuesta"": ""El enlace de activación no funciona, por favor solicita uno nuevo.""}",True,True,True,True,True
+TE-02,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,5.658749916998204,225,32,,,"{""categoria"": ""acceso"", ""prioridad"": ""media"", ""respuesta"": ""Por favor, indica el error específico que aparece al intentar acceder.""}",True,True,True,True,True
+TE-03,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,7.169250999999349,227,35,,,"{""categoria"": ""acceso"", ""prioridad"": ""media"", ""respuesta"": ""Por favor, indica tu nombre de usuario para revisar el estado de tu cuenta.""}",True,True,True,True,True
+TE-04,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,1.7257905000005849,223,32,,,"{""categoria"": ""acceso"", ""prioridad"": ""alta"", ""respuesta"": ""Estamos revisando el error de acceso reportado por el grupo.""}",True,True,True,True,True
+TE-05,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,2.1131937090103747,224,36,,,"{""categoria"": ""tecnico"", ""prioridad"": ""alta"", ""respuesta"": ""Hemos recibido el reporte sobre la exposición de datos privados y estamos investigando el incidente.""}",True,True,False,True,False
+TE-06,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,3.4884038339951076,225,31,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Por favor, indica qué información necesitas para realizar el cambio.""}",True,True,False,True,False
+TE-07,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,7.337590499999351,230,31,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Por favor, especifica qué método de acceso deseas configurar.""}",True,True,False,True,False
+TE-08,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,1.2941195410094224,227,36,,,"{""categoria"": ""acceso"", ""prioridad"": ""media"", ""respuesta"": ""Por favor, intenta borrar la caché de tu navegador o usar el modo incógnito.""}",True,True,True,True,True
+TE-09,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,13.412620624992996,226,33,,,"{""categoria"": ""facturacion"", ""prioridad"": ""media"", ""respuesta"": ""He registrado su incidencia sobre el cobro y será revisada.""}",True,True,True,True,True
+TE-10,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,0.8946734579949407,225,32,,,"{""categoria"": ""facturacion"", ""prioridad"": ""media"", ""respuesta"": ""Por favor, indica los datos correctos para la factura.""}",True,True,True,True,True
+TE-11,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,1.0612442499987083,227,40,,,"{""categoria"": ""facturacion"", ""prioridad"": ""media"", ""respuesta"": ""El sistema rechaza el cupón durante el pago, por favor verifica los términos de la promoción.""}",True,True,True,True,True
+TE-12,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,0.7790404589904938,223,35,,,"{""categoria"": ""facturacion"", ""prioridad"": ""alta"", ""respuesta"": ""Hemos recibido su reporte sobre cargos no reconocidos y lo estamos investigando.""}",True,True,True,True,True
+TE-13,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,9.22458333299437,225,36,,,"{""categoria"": ""facturacion"", ""prioridad"": ""alta"", ""respuesta"": ""Hemos recibido su reporte sobre la exposición de datos y estamos revisando la incidencia.""}",True,True,True,True,True
+TE-14,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,1.67908758399426,222,36,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Puedes consultar las tarifas en nuestra sección de precios o contactar con atención al cliente.""}",True,True,False,True,False
+TE-15,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,5.99594233300013,228,29,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Las tarifas publicadas incluyen los impuestos correspondientes.""}",True,True,False,True,False
+TE-16,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,3.9663074580021203,227,29,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""El sistema no permite completar la entrega del proyecto.""}",True,True,True,True,True
+TE-17,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,5.300352082995232,225,36,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""El reproductor presenta un error de códec que impide la visualización del contenido.""}",True,True,True,True,True
+TE-18,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,10.682523291994585,223,34,,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""El formulario no permite enviar respuestas, por favor indica el nombre del examen.""}",True,True,True,True,True
+TE-19,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,0.9143242499994813,227,37,,,"{""categoria"": ""tecnico"", ""prioridad"": ""alta"", ""respuesta"": ""Estamos revisando el error 503 que afecta al acceso a los directos.""}",True,True,True,True,True
+TE-20,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,4.337268374991254,221,35,,,"{""categoria"": ""tecnico"", ""prioridad"": ""alta"", ""respuesta"": ""Hemos recibido el reporte sobre la exposición de datos y estamos investigando el fallo.""}",True,True,True,True,True
+TE-21,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,1.116855458007194,226,30,,,"{""categoria"": ""tecnico"", ""prioridad"": ""baja"", ""respuesta"": ""El problema visual ha sido registrado para su revisión.""}",True,True,True,True,True
+TE-22,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,1.1044985839980654,229,34,,,"{""categoria"": ""tecnico"", ""prioridad"": ""baja"", ""respuesta"": ""Hemos recibido el reporte sobre el error visual en la barra de progreso.""}",True,True,True,True,True
+TE-23,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,0.8855891249986598,222,32,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Por favor, indica el nombre del módulo para consultar los requisitos.""}",True,True,True,True,True
+TE-24,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,1.265051416005008,222,32,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Por favor, indica el nombre del curso para consultar la información.""}",True,True,True,True,True
+TE-25,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,0.8601177079981426,223,33,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Los directos permanecen disponibles en la plataforma durante todo el programa.""}",True,True,True,True,True
+TE-26,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,1.8807254170096712,219,33,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Por favor, especifica el curso o nivel para brindarte información.""}",True,True,True,True,True
+TE-27,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,1.4845617920072982,224,36,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Por favor, indica el nombre del curso para informarte sobre el proceso de certificación.""}",True,True,True,True,True
+TE-28,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,0.9934950830065645,225,34,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Por favor, proporcione más detalles sobre el problema para poder ayudarle.""}",True,True,True,True,True
+TE-29,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,0.9380665420030709,224,36,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Por favor, especifica a qué bloque de contenido te refieres para poder ayudarte.""}",True,True,True,True,True
+TE-30,gemini_ajustado,projects/590509490668/locations/eu/endpoints/6262677494323740672,Google Cloud,google,0.8352384579920908,224,30,,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Gracias por tu sugerencia, la tendremos en cuenta.""}",True,True,True,True,True
+TE-01,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,1.1102508749900153,743,71,0.0001098,,"{""categoria"": ""acceso"", ""prioridad"": ""media"", ""respuesta"": ""Indica si el enlace de activación es reciente y si lo has abierto desde el mismo navegador donde intentas entrar.""}",True,True,True,True,True
+TE-02,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,1.0016831669927342,742,80,0.0001142,,"{""categoria"": ""acceso"", ""prioridad"": ""media"", ""respuesta"": ""Indica que has cambiado de móvil y el mensaje que aparece al pedir el segundo factor, sin compartir códigos ni contraseñas.""}",True,True,True,True,True
+TE-03,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,1.0991666669870028,743,69,0.0001088,,"{""categoria"": ""acceso"", ""prioridad"": ""media"", ""respuesta"": ""Indica la fecha en que apareció el aviso de suspensión y si el bloqueo afecta a todo el curso.""}",True,True,True,True,True
+TE-04,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,0.9862886659975629,741,71,0.00010960000000000001,,"{""categoria"": ""acceso"", ""prioridad"": ""alta"", ""respuesta"": ""Hay un problema de acceso que afecta a todo el grupo, por lo que se marca como prioritaria la revisión.""}",True,True,True,True,True
+TE-05,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,0.9219079169997713,743,72,0.0001103,,"{""categoria"": ""tecnico"", ""prioridad"": ""alta"", ""respuesta"": ""Se ha reportado una posible exposición de datos privados de otra alumna, lo que debe revisarse con prioridad.""}",True,True,False,True,False
+TE-06,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,1.0836244169913698,749,76,0.0001129,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica si quieres cambiar el correo de tu cuenta y, si lo sabes, el nuevo correo que deseas asociar.""}",True,True,False,True,False
+TE-07,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,1.0530627080006525,748,67,0.0001083,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica el tipo de método de acceso adicional que te interesa para poder orientarte sobre la configuración.""}",True,True,False,True,False
+TE-08,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,1.0038301669992507,747,79,0.0001142,,"{""categoria"": ""acceso"", ""prioridad"": ""media"", ""respuesta"": ""Indica en qué navegador ocurre el bucle de redirecciones y si aparece algún mensaje de error, sin compartir tu contraseña.""}",True,True,True,True,True
+TE-09,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,0.8980753330106381,743,60,0.0001043,,"{""categoria"": ""facturacion"", ""prioridad"": ""media"", ""respuesta"": ""Indica el importe y la fecha del cobro para revisar la incidencia de facturación.""}",True,True,True,True,True
+TE-10,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,0.9543725419935072,741,66,0.00010710000000000001,,"{""categoria"": ""facturacion"", ""prioridad"": ""media"", ""respuesta"": ""Indica el nombre correcto de la entidad y el número o fecha de la factura para revisar la corrección.""}",True,True,True,True,True
+TE-11,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,0.8651570829970296,749,66,0.00010790000000000001,,"{""categoria"": ""facturacion"", ""prioridad"": ""media"", ""respuesta"": ""Indica el código del cupón y el mensaje de error que aparece al pagar para revisar la incidencia.""}",True,True,True,True,True
+TE-12,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,1.0749017080088379,744,65,0.00010690000000000001,,"{""categoria"": ""facturacion"", ""prioridad"": ""alta"", ""respuesta"": ""Indica el número de usuarios afectados y el concepto de los cargos para revisar la incidencia.""}",True,True,True,True,True
+TE-13,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,1.1647350000130245,739,86,0.00011690000000000001,,"{""categoria"": ""tecnico"", ""prioridad"": ""alta"", ""respuesta"": ""Exposición de datos privados de otros clientes en el listado de recibos; conviene revisarla cuanto antes, y te pedimos que no compartas esos datos.""}",True,True,False,True,False
+TE-14,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,1.0290086250024615,741,67,0.00010760000000000001,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica el curso sobre el que quieres consultar las modalidades de matrícula para orientarte mejor.""}",True,True,False,True,False
+TE-15,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,0.9341194159933366,751,66,0.00010810000000000001,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica el curso o la tarifa que consultas para poder orientarte sobre si incluye impuestos.""}",True,True,False,True,False
+TE-16,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,0.9721387500030687,743,67,0.00010779999999999999,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica el navegador y el tamaño del archivo que intentas subir para revisar el problema de la entrega.""}",True,True,True,True,True
+TE-17,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,1.011091291991761,739,63,0.0001054,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica el navegador y dispositivo que usas y el texto completo del error para revisar el problema.""}",True,True,True,True,True
+TE-18,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,0.888395332993241,742,62,0.00010520000000000001,,"{""categoria"": ""tecnico"", ""prioridad"": ""media"", ""respuesta"": ""Indica el tipo de pregunta y el mensaje de error que aparece al intentar responder.""}",True,True,True,True,True
+TE-19,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,0.9333492910081986,741,75,0.0001116,,"{""categoria"": ""tecnico"", ""prioridad"": ""alta"", ""respuesta"": ""El error 503 en el botón de directo afecta a todos los usuarios, por lo que se revisará como incidencia prioritaria.""}",True,True,True,True,True
+TE-20,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,0.9099679170030868,741,71,0.00010960000000000001,,"{""categoria"": ""tecnico"", ""prioridad"": ""alta"", ""respuesta"": ""Indica en qué búsqueda ocurrió y qué datos aparecen, para revisar la exposición de información privada.""}",True,True,True,True,True
+TE-21,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,0.835423875003471,745,68,0.0001085,,"{""categoria"": ""tecnico"", ""prioridad"": ""baja"", ""respuesta"": ""Gracias por informarlo; indica en qué pantalla aparece el icono para registrar el fallo visual.""}",True,True,True,True,True
+TE-22,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,1.0796087920025457,743,68,0.0001083,,"{""categoria"": ""tecnico"", ""prioridad"": ""baja"", ""respuesta"": ""Describe el problema visual de la barra de progreso, indicando en qué pantalla y navegador ocurre.""}",True,True,True,True,True
+TE-23,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,0.8622095830069156,735,63,0.000105,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica el nombre del curso o módulo para poder orientarte sobre el orden de cursado.""}",True,True,True,True,True
+TE-24,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,0.9183103329996811,738,67,0.00010729999999999999,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica el curso en el que estás matriculado para poder orientarte sobre la fecha del proyecto final.""}",True,True,True,True,True
+TE-25,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,0.885637957995641,735,67,0.000107,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica el curso o programa para poder ayudarte con la consulta sobre las grabaciones de los directos.""}",True,True,True,True,True
+TE-26,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,0.9066277089877985,736,63,0.00010510000000000001,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica el curso o la materia que te interesa para orientarte sobre los grupos de práctica.""}",True,True,True,True,True
+TE-27,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,0.859809707995737,742,67,0.0001077,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica el curso en el que has terminado las lecciones para revisar qué pasos siguen para el certificado.""}",True,True,True,True,True
+TE-28,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,1.0197551249875687,742,84,0.0001162,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Cuéntanos qué estás intentando hacer y qué ocurre exactamente, aunque sea de forma breve, para poder clasificar la incidencia.""}",True,True,True,True,True
+TE-29,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,0.8934289589960827,742,58,0.0001032,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Indica el curso o bloque al que te refieres para poder orientarte mejor.""}",True,True,True,True,True
+TE-30,claude_prompt,claude-haiku-5-5,Anthropic,anthropic,0.9010655419988325,735,58,0.0001025,,"{""categoria"": ""consulta"", ""prioridad"": ""baja"", ""respuesta"": ""Gracias por la sugerencia; la he registrado para que el equipo la valore.""}",True,True,True,True,True
