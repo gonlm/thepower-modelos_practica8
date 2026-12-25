@@ -45,8 +45,6 @@ El coste estimado de las 30 consultas de Claude fue de 0,0032573 USD según las 
 
 ## Conclusión
 
-Qwen LoRA obtuvo la mayor precisión simultánea de esta muestra (% de aciertos en la clasificación de la categoría y la prioridad, sobre el total de casos del test). Para una aplicación que ya utilice Google Cloud, probablemente tendría sentido usar Gemini base dado que el ajusto no aportó una mejora notable sobre la precisión agregada (% aciertos sobre categoría, priodidad y "ambas", sobre el total de casos del test) y, además, añade costes y gestiones potenciales.
-
 Qwen LoRA obtuvo el mayor número de casos con categoría y prioridad correctas, con 26 aciertos de 30, frente a los 25 de Gemini base y ajustado. Para una aplicación que ya utilice Google Cloud, elegiría inicialmente Gemini base, ya que el ajuste mantuvo los mismos porcentajes de acierto en categoría (83,33 %), prioridad (100 %) y ambas etiquetas (83,33 %), y el modelo ajustado supone costes y tareas de gestión adicionales.
 
 Los datos de test no se utilizaron para ajustar el modelo. Los archivos originales y el informe se conservan en esta carpeta y en `informe/`.
