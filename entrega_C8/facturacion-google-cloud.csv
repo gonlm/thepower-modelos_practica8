@@ -1,0 +1,11 @@
+Descripción del servicio,ID de servicio,Descripción del SKU,ID de SKU,Cantidad de uso,Unidad de uso,Costo de uso (€),Programas de ahorros (€),Otros ahorros (€),Subtotal sin redondear (€),Subtotal (€),Cambio porcentual en el subtotal en comparación con el período anterior
+Vertex AI,C7E2-9256-1C43,Gemini 3.1 Flash Lite tuning,8D36-99C2-20D5,"120,572",count,0.33,0.00,0.00,0.329360,0.33,Nuevo
+Vertex AI,C7E2-9256-1C43,Gemini 3.1 Flash Lite Regional Text Output - Predictions,4476-E8B6-F0E6,"1,850",count,0.00,0.00,0.00,0.002779,0.00,Nuevo
+Vertex AI,C7E2-9256-1C43,Gemini 3.1 Flash Lite Tuned Regional Text Input - Predictions,3877-F131-9606,"6,966",count,0.00,0.00,0.00,0.002616,0.00,Nuevo
+Vertex AI,C7E2-9256-1C43,Gemini 3.1 Flash Lite Tuned Regional Text Output - Predictions,4A44-7568-9829,"1,038",count,0.00,0.00,0.00,0.002338,0.00,Nuevo
+Vertex AI,C7E2-9256-1C43,Gemini 3.1 Flash Lite Regional Text Input - Predictions,35D1-0973-0F96,"6,966",count,0.00,0.00,0.00,0.001743,0.00,Nuevo
+Cloud Storage,95FF-2EF5-5EA1,Regional Standard Class A Operations,4DBF-185F-A415,6,count,0.00,0.00,0.00,0.000000,0.00,Nuevo
+Cloud Storage,95FF-2EF5-5EA1,Regional Standard Class B Operations,7870-010B-2763,1,count,0.00,0.00,0.00,0.000000,0.00,Nuevo
+,,,,,,,,Subtotal,0.338836,0.34
+,,,,,,,,Impuesto,0.000000,0.00
+,,,,,,,,Total,0.338836,0.34

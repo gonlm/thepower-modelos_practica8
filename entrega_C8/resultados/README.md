@@ -43,6 +43,8 @@ En esta muestra, Gemini ajustado generó un 43,74 % menos de tokens de salida y 
 
 El coste estimado de las 30 consultas de Claude fue de 0,0032573 USD según las tarifas configuradas en el evaluador. No equivale a una factura.
 
+El informe de facturación se encuentra en `thepower-modelos/entrega_C8/facturacion-google-cloud.csv`
+
 ## Conclusión
 
 Qwen LoRA obtuvo el mayor número de casos con categoría y prioridad correctas, con 26 aciertos de 30, frente a los 25 de Gemini base y ajustado. Para una aplicación que ya utilice Google Cloud, elegiría inicialmente Gemini base, ya que el ajuste mantuvo los mismos porcentajes de acierto en categoría (83,33 %), prioridad (100 %) y ambas etiquetas (83,33 %), y el modelo ajustado supone costes y tareas de gestión adicionales.
