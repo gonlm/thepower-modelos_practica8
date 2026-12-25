@@ -15,5 +15,3 @@
 ## Evidencias originales
 
 Los archivos JSONL de las seis condiciones se conservan en [resultados](resultados/). Los resultados de Qwen proceden de la práctica 7. Las evaluaciones de Gemini y Claude se realizaron para esta práctica.
-
-El coste de Google Cloud queda pendiente de confirmación en facturación. El análisis distingue el coste de entrenamiento del de inferencia.
